@@ -3,16 +3,17 @@
 ### Controle de Versões
 |     Versão    |     Data      |     Autor         |
 | ------------- | ------------- | -------------     |
-| 0.1           | 18/11/2025    | Guilherme Moreira |
+| 0.1           | 19/11/2025    | Guilherme Moreira |
 
 ### Objetivos deste Projeto
-
+Desenvolver um site de mídia social voltado ao compartilhamento de fotos de viagens.
 
 ### Justificativa do Projeto
+Cada vez mais com a globalização ocorrendo no mundo, a vontade de conhecer novos lugares só cresce, com a nossa platafoma usuarios irão poder compartilhar suas experiencias em viagens atraves de suas postagens. Viajou? Postou!
 
 
 ### Prazo
-
+20 Dias
 
 ### Descrição do Projeto e principais requisitos.
 
