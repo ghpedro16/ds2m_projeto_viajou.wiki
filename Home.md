@@ -4,7 +4,6 @@
 |     Versão    |     Data      |     Autor         |
 | ------------- | ------------- | -------------     |
 | 1.0           | 18/11/2025    | Guilherme Moreira |
-| ------------- | ------------- | -------------     |
 | 1.1           | 19/11/2025    | Pedro Silva       |
 
 ### Objetivos deste Projeto
