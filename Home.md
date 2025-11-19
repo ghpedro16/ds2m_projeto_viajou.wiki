@@ -22,27 +22,17 @@ Cada vez mais com a globalização ocorrendo no mundo, a vontade de conhecer nov
 
 
 #### Estrutura do site:
-##### Header
-
-
-##### Seção 1 – Habilidades
-
-
-##### Seção 2 – Projetos
-
-
-##### Seção 3 – Formação e Experiências Profissionais
-
-
-##### Footer
 
 
 ### Equipe do Projeto
-|     Nome            | Responsabilidade                  | Nivel de Autoridade |
-| -------------       |   -------------                   | -------------       |
-|                     |                                   |                     |
+|     Nome            | Responsabilidade     | Nivel de Autoridade |
+| -------------       |   -------------      | -------------       |
+| Guilherme Moreira   | FullStack            | Alta                |
+| Gustavo Mathias     | FullStack            | Alta                |
+| Pedro Henrique      | FullStack            | Alta                |
 
 ### Gerente do Projeto
+Pedro Henrique
 
 ### Patrocinador
 
@@ -71,14 +61,14 @@ Cada vez mais com a globalização ocorrendo no mundo, a vontade de conhecer nov
 
 
 ### Riscos
-|     Riscos                         | Solução     |
-| -------------                      |------------- |
-|                        |                        |
+|     Riscos             | Solução      |
+| -------------          |------------- |
+|                        |              |
 
 
 ### Fluxo de Caixa do Projeto
 #### Entrada
-Orçamento total:
+Orçamento total:R$ 15000
 
 #### Saída
 |     Descrição          |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
