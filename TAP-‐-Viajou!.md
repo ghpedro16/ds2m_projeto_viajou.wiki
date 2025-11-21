@@ -1,45 +1,39 @@
 # TAP (Termo de Abertura de Projeto)
 
-### Controle de Versões
+## Controle de Versões
 |     Versão    |     Data      |     Autor         |
 | ------------- | ------------- | -------------     |
 | 1.0           | 18/11/2025    | Guilherme Moreira |
 | 1.1           | 19/11/2025    | Pedro Silva       |
 
-### Objetivos deste Projeto
+## Objetivos deste Projeto
 Desenvolver um site de mídia social voltado ao compartilhamento de fotos de viagens.
 
-### Justificativa do Projeto
+## Justificativa do Projeto
 Cada vez mais com a globalização ocorrendo no mundo, a vontade de conhecer novos lugares só cresce, com a nossa platafoma usuários irão poder compartilhar suas experiencias em viagens atraves de suas postagens. Viajou? Postou!
 
+## Descrição do Projeto
+O sistema é uma aplicacão web com foco em facilitar o compartilhamento e interação de usuários ao redor do mundo sobre suas viagens.
 
-### Prazo
-20 Dias
+### Principais Requisitos
+Item 1: Criação de conta - O Usuário deverá se autenticar no aplicativo para acessar.
 
-### Descrição do Projeto e principais requisitos.
+Item 2: Postagens - O Usuário poderá publicar fotos e vídeos de suas viagens, além de adicionar legendas e categoriza-las.
 
+Item 3: Feed - O Usuário encontrará na sua tela principal diversas postagens de outros usuários.
 
-#### Protótipos:
+Item 4: Interações - O Usuário poderá seguir e comentar em postagens de outros usuários.
 
-
-#### Estrutura do site:
-
-
-### Equipe do Projeto
+## Equipe do Projeto
 |     Nome            | Responsabilidade     | Nivel de Autoridade |
 | -------------       |   -------------      | -------------       |
 | Guilherme Moreira   | FullStack            | Alta                |
 | Gustavo Mathias     | FullStack            | Alta                |
 | Pedro Henrique      | FullStack            | Alta                |
 
-### Gerente do Projeto
-Pedro Henrique
+Gerente do Projeto - Pedro Silva
 
-### Patrocinador
-
-
-### StakeHolders
-
+Patrocinador - SENAI Jandira
 
 ### Premissas e Restrições
 #### Premissas:
