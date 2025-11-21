@@ -5,6 +5,7 @@
 | ------------- | ------------- | -------------     |
 | 1.0           | 18/11/2025    | Guilherme Moreira |
 | 1.1           | 19/11/2025    | Pedro Silva       |
+| 1.2           | 21/11/2025    | Pedro Silva       |
 
 ## Objetivos deste Projeto
 Desenvolver um site de mídia social voltado ao compartilhamento de fotos de viagens.
@@ -31,48 +32,51 @@ Item 4: Interações - O Usuário poderá seguir e comentar em postagens de outr
 | Gustavo Mathias     | FullStack            | Alta                |
 | Pedro Henrique      | FullStack            | Alta                |
 
-Gerente do Projeto - Pedro Silva
+Gerente do Projeto - coordenação compartilhada entre a equipe
 
 Patrocinador - SENAI Jandira
 
-### Premissas e Restrições
-#### Premissas:
-* As ferramentas e tecnologias necessárias para o desenvolvimento (IDE, Git, HTML, CSS, NodeJS, SQL etc.) já estão configuradas e disponíveis.
-* As plataformas de hospedagem (como GitHub Pages ou Render) continuarão a oferecer um plano gratuito que atenda às necessidades do projeto.
-* O conteúdo (textos, links de projetos, etc.) está pronto ou será produzido rapidamente durante o desenvolvimento.
+## Premissas e Restrições
+### Premissas:
+* Tecnologias serão definidas previamente e não poderão ser alteradas após o início do desenvolvimento.
+* O projeto deverá utilizar de ferramentas e serviços gratuitos.
+* O objetivo principal é permitir que usuários registrem viagens, incluindo textos, fotos, locais e datas.
 
-#### Restrições
-* Orçamento: O custo do projeto está limitado ao valor das horas de trabalho estipuladas.
-* Tempo: O desenvolvimento deve ser concluído dentro da estimativa de 13 a 18 dias.
-* Escopo: O projeto se limitará aos requisitos definidos. Funcionalidades complexas, como integração com banco de dados, estão fora do escopo inicial.
-* Recursos: O projeto será desenvolvido por um grupo composto por 3 integrantes, nos laboratórios de estudo do SENAI Jandira.
+### Restrições
+* Orçamento: Zero orçamento disponível.
+* Tempo: O desenvolvimento deve ser concluído dentro da estimativa de no máximo 3 semanas.
+* Escopo: O projeto se limitará aos requisitos definidos.
+* Recursos: O projeto será desenvolvido nos laboratórios de estudo do SENAI Jandira.
 
-### Entregáveis
-#### Protótipos
+## Entregáveis
+* Sistema publicado em ambiente gratuito.
+* Código organizado e publicado no GitHub.
+* Layout responsivo para Desktop, Tablet e Mobile.
+* Documentação da API no Swagger.
+* Documentação do Banco de Dados Relacional.
 
+## Marcos do Projeto
+| Marcos                                      | Previsão |
+|---------------------------------------------|----------|
+| Planejamento e Levantamento de Requisitos   | Semana 1 |
+| Prototipação de Baixa e Alta Fidelidade     | Semana 1 |
+| Modelagem e Estruturação do Banco de Dados  | Semana 2 |
+| Codificação de CRUD's básicos da API        | Semana 2 |
+| Criação dos Layouts da aplicação            | Semana 2 |
+| Testes e Correções de empecilhos            | Semana 3 |
+| Deploy do Projeto                           | Semana 3 |
+| Entrega e Apresentação                      | Semana 3 |
 
-#### Página Web
+## Riscos
+|                Riscos                 | Probabilidade |   Impacto   |                       Mitigação                          |
+|---------------------------------------|---------------|-------------|----------------------------------------------------------|
+| Não cumprimento do prazo previsto     |     Média     |    Alto     | Divisão das tarefas e foco diário                        |
+| Mudanças constantes de requisitos     |     Baixa     |    Alto     | Validar funcionalidades com protótipo antes de codar     |
+| Conflitos pessoais ou de estilo       |     Média     |    Alto     | Incentivar feedback construtivo no final de cada sprint  |
 
+## Fluxo de Caixa do Projeto
+### Entrada
+O projeto não terá entradas financeiras, pois será utilizados apenas recursos da escola.
 
-### Marcos
-|     Marcos              | Previsão     |
-| -------------           |------------- |
-|                         |              |
-
-
-### Riscos
-|     Riscos             | Solução      |
-| -------------          |------------- |
-|                        |              |
-
-
-### Fluxo de Caixa do Projeto
-#### Entrada
-Orçamento total:R$ 15000
-
-#### Saída
-|     Descrição          |  Valor Unitário  | Quantidade (h / un) | Total (R$)    |
-| -------------          |   -------------  | -------------       | ------------- |
-|                        |                  |                     |               |
-|                        |                  |                     |               |
-|                        |                  |                     |               |
+### Saída
+O projeto não terá custos, pois será utilizadas apenas ferramentas e serviços gratuitos.
